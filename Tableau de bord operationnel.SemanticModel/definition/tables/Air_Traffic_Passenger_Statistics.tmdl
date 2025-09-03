@@ -1,0 +1,128 @@
+table Air_Traffic_Passenger_Statistics
+	lineageTag: 787144b0-274b-41c4-8e01-61be61d0ed81
+
+	column 'Activity Period'
+		dataType: int64
+		formatString: 0
+		lineageTag: ffe1b153-b193-40bf-ba79-a3d075745e3c
+		summarizeBy: none
+		sourceColumn: Activity Period
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Activity Period Start Date'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6d729f0f-6390-45ab-bc67-640e4f7c9be8
+		summarizeBy: none
+		sourceColumn: Activity Period Start Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Operating Airline'
+		dataType: string
+		lineageTag: 920cf038-66fd-4301-b601-e49bc71833c7
+		summarizeBy: none
+		sourceColumn: Operating Airline
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operating Airline IATA Code'
+		dataType: string
+		lineageTag: 4d1e9ab4-ac06-4998-a9b6-ccaae62ea93c
+		summarizeBy: none
+		sourceColumn: Operating Airline IATA Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GEO Summary'
+		dataType: string
+		lineageTag: 362a95d9-3d6c-4e0a-ad9d-1f0f1df4a701
+		summarizeBy: none
+		sourceColumn: GEO Summary
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GEO Region'
+		dataType: string
+		lineageTag: 99fb76f9-858e-4c54-9a93-3bdef8d879e3
+		summarizeBy: none
+		sourceColumn: GEO Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Activity Type Code'
+		dataType: string
+		lineageTag: 33b05c36-4d72-44f3-9733-a65491701feb
+		summarizeBy: none
+		sourceColumn: Activity Type Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Price Category Code'
+		dataType: string
+		lineageTag: 23066c7c-e83a-4800-b754-07f6e66a2ca8
+		summarizeBy: none
+		sourceColumn: Price Category Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Terminal
+		dataType: string
+		lineageTag: 1c90b823-8442-4c17-a470-bfec4cf72986
+		summarizeBy: none
+		sourceColumn: Terminal
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Boarding Area'
+		dataType: string
+		lineageTag: f2c4c988-8ac8-4b31-9416-54c360228eb5
+		summarizeBy: none
+		sourceColumn: Boarding Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Passenger Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 817e7a45-748e-41fd-b6b3-7fa405d66f88
+		summarizeBy: sum
+		sourceColumn: Passenger Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_as_of
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ad7ccbbc-8358-45f4-9e9b-82ab01fd5460
+		summarizeBy: none
+		sourceColumn: data_as_of
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_loaded_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e9d92ee4-0878-4985-a953-476207c443f2
+		summarizeBy: none
+		sourceColumn: data_loaded_at
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Air_Traffic_Passenger_Statistics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\DELL XPS\Downloads\MY PORTFOLIO DATA ANALYST\Simulation stage\Mesure-et-suivi-de-l--volution-du-trafic-passagers-par-compagnie-a-rienne-\data\Air_Traffic_Passenger_Statistics.csv"),[Delimiter=";", Columns=13, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"En-têtes promus" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Type modifié" = Table.TransformColumnTypes(#"En-têtes promus",{{"Activity Period", Int64.Type}, {"Activity Period Start Date", type date}, {"Operating Airline", type text}, {"Operating Airline IATA Code", type text}, {"GEO Summary", type text}, {"GEO Region", type text}, {"Activity Type Code", type text}, {"Price Category Code", type text}, {"Terminal", type text}, {"Boarding Area", type text}, {"Passenger Count", Int64.Type}, {"data_as_of", type datetime}, {"data_loaded_at", type datetime}})
+				in
+				    #"Type modifié"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

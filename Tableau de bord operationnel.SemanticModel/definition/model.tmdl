@@ -1,0 +1,21 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBIDesktopVersion = 2.144.679.0 (25.06)+ef40146207b86a826d1c72a7727a743ee37450e9
+
+annotation PBI_QueryOrder = ["Air_Traffic_Passenger_Statistics"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Air_Traffic_Passenger_Statistics
+ref table Date
+
+ref cultureInfo fr-FR
+

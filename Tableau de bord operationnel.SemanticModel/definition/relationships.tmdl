@@ -1,0 +1,4 @@
+relationship b72957d2-f099-0843-6b9d-4c095313ec8b
+	fromColumn: Air_Traffic_Passenger_Statistics.'Activity Period'
+	toColumn: Date.Date
+

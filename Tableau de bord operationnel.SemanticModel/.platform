@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Tableau de bord operationnel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7b71551c-479b-42ee-aa19-53a2bbfadb1d"
+  }
+}

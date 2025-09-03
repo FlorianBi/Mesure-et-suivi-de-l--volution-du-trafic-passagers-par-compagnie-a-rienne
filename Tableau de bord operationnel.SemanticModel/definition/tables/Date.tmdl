@@ -1,0 +1,68 @@
+table Date
+	lineageTag: cc7628ea-6bde-4dec-b065-4a2a8ba46e09
+
+	column Date
+		formatString: General Date
+		lineageTag: 4dd61b93-0292-4f30-83e3-acfb05851a23
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Annee
+		formatString: 0
+		lineageTag: cbf6da40-08e2-4736-9353-2be1a85b9e28
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Annee]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mois
+		formatString: 0
+		lineageTag: 9138af1f-f543-4e93-adb3-e0e238b1af8d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mois_nom '
+		lineageTag: 32c948c1-7bce-4f5b-9d4a-8169a34ba90c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois_nom ]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mois abrege'
+		lineageTag: e20fd6dc-b4b1-4e13-89c8-4a88d7a737a7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois abrege]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source = ```
+				
+				ADDCOLUMNS(CALENDARAUTO(),
+				           "Annee", YEAR([date]),
+				           "Mois", MONTH([date]),
+				           "Mois_nom ", FORMAT([Date],"MMMM"),
+				           "Mois abrege", FORMAT([Date],"MMM")/*,
+				           "Mois mini", 
+				           SWITCH(
+				                MONTH([date]),
+				                1, "J", 2, "F", 3, "M", 4, "Av",
+				                5, "M" & UNICHAR(8201), 6, "J" & UNICHAR(8201), 
+				                7, "J" & UNICHAR(8201), 8, "Ao" & UNICHAR(8201),
+				                9, "S", 10, "O", 11, "N", 12, "D"
+				            )*/
+				)
+				```
+
+	annotation PBI_Id = ccae056c8ddd49c8a7f77d1ad3d6d0f9
+
