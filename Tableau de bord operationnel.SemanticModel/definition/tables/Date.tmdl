@@ -44,6 +44,16 @@ table Date
 
 		annotation SummarizationSetBy = Automatic
 
+	column Jour
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d270df6-f903-4632-969c-269c579cd55c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Jour]
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Date = calculated
 		mode: import
 		source = ```
@@ -52,7 +62,7 @@ table Date
 				           "Annee", YEAR([date]),
 				           "Mois", MONTH([date]),
 				           "Mois_nom ", FORMAT([Date],"MMMM"),
-				           "Mois abrege", FORMAT([Date],"MMM")/*,
+				           "Mois abrege", FORMAT([Date],"MMM"),/*,
 				           "Mois mini", 
 				           SWITCH(
 				                MONTH([date]),
@@ -61,6 +71,7 @@ table Date
 				                7, "J" & UNICHAR(8201), 8, "Ao" & UNICHAR(8201),
 				                9, "S", 10, "O", 11, "N", 12, "D"
 				            )*/
+				            "Jour", FORMAT([Date],"DD")
 				)
 				```
 

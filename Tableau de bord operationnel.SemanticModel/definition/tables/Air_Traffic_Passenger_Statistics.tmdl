@@ -1,6 +1,44 @@
 table Air_Traffic_Passenger_Statistics
 	lineageTag: 787144b0-274b-41c4-8e01-61be61d0ed81
 
+	measure 'Passenger Count Previous Year' =
+			
+			CALCULATE(
+			    SUM(Air_Traffic_Passenger_Statistics[Passenger Count]), SAMEPERIODLASTYEAR(Air_Traffic_Passenger_Statistics[Activity Period Start Date])
+			)
+		formatString: 0
+		lineageTag: 4b5b01ab-0abd-4ef4-a982-8dd48d86fa6f
+
+	measure 'Passenger Count Year' = SUM(Air_Traffic_Passenger_Statistics[Passenger Count])
+		formatString: 0
+		lineageTag: 95bb5206-0cac-45b1-9fba-326fd1f443a7
+
+	measure '%MoM Passengers' =
+			
+			DIVIDE (
+			    [Passenger Count Year] - [Passenger Count Previous Year],
+			    [Passenger Count Previous Year]
+			)
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 6822fe03-edb6-4d25-b197-79cb5e77234e
+
+	measure 'Passengers last 5 years' =
+			
+			CALCULATE (
+			    VALUES(Air_Traffic_Passenger_Statistics[Passenger Count]),
+			    Air_Traffic_Passenger_Statistics[Activity Period Start Date] >= 01/01/2020
+			)
+		formatString: 0
+		lineageTag: 94d32fa6-406e-4944-94b8-63b8239e9fb7
+
+	measure 'Color passenger Operator' = ```
+			
+			    IF(Air_Traffic_Passenger_Statistics[Passenger Count Year] <= 600000
+			    ,"red"
+			    ,"118DFF")
+			```
+		lineageTag: a90acee9-62fd-44f1-b8de-5f4bab194319
+
 	column 'Activity Period'
 		dataType: int64
 		formatString: 0
@@ -12,7 +50,7 @@ table Air_Traffic_Passenger_Statistics
 
 	column 'Activity Period Start Date'
 		dataType: dateTime
-		formatString: Long Date
+		formatString: Short Date
 		lineageTag: 6d729f0f-6390-45ab-bc67-640e4f7c9be8
 		summarizeBy: none
 		sourceColumn: Activity Period Start Date

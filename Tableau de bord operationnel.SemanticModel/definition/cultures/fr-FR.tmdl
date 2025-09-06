@@ -2,8 +2,3124 @@ cultureInfo fr-FR
 
 	linguisticMetadata =
 			{
-			  "Version": "1.0.0",
-			  "Language": "en-US"
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "air_traffic_passenger_statistic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "air traffic passenger statistic": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Air_Traffic_Passenger_Statistics": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "passenger statistic": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "traffic passenger statistic": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "air traffic passenger digit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "air traffic passenger measurement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "air traffic passenger fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "traffic passenger digit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "traffic passenger measurement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "traffic passenger fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "passenger digit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "passenger measurement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "passenger fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "air traffic passenger number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.activity_period": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Activity Period"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "activity period": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "period": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "activity era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "activity epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "activity age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "activity stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "activity phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.activity_period_start_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Activity Period Start Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "activity period start date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "period start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "activity period start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "period start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "activity period start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "period start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "activity period commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "activity period inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "activity period kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "period commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "air_traffic_passenger_statistic.operating_airline": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Operating Airline"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "operating airline": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "airline": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "operating carrier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "carrier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "operating flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.operating_airline_IATA_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Operating Airline IATA Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "operating airline IATA code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IATA code": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "airline IATA code": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "operating airline iata id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "airline iata id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "iata id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "operating airline iata key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "airline iata key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "iata key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.GEO_summary": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "GEO Summary"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GEO summary": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "summary": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "geo synopsis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "geo explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "geo extraction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "geo summarisation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "synopsis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "extraction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "summarisation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "geo review": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "geo abstract": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Type de vol": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.GEO_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "GEO Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GEO region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "region": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "geo location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "geo province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "geo area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "geo district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "geo section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "geo zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "geo continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.activity_type_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Activity Type Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "activity type code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type code": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "activity type id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "type id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "activity type key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "type key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "activity category code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "activity genre code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "activity manner code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "activity variety code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "genre code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.price_category_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Price Category Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "price category code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category code": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "price category id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "category id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "price category key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "category key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "price classification code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "classification code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "price class code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "price group code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "price type code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "price grouping code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.terminal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Terminal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "terminal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "incurable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mortal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "life-threatening": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "depot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "airport": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.boarding_area": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Boarding Area"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "boarding area": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "area": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "boarding region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "boarding locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "boarding locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "boarding neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "boarding district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "boarding continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "boarding field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Zone d'embarquement": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.passenger_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Passenger Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "passenger count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "passenger amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.data_as_of": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "data_as_of"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data as of": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data_as_of": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "fact as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "info as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "statistic as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "document as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "figure as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "record as of": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "air_traffic_passenger_statistic.data_loaded_at": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "data_loaded_at"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data loaded at": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data_loaded_at": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "fact loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "info loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "statistic loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "document loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "figure loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "record loaded at": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "air_traffic_passenger_statistic.passenger_count_previous_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Passenger Count Previous Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "passenger count previous year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "passenger count previous yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "passenger amount previous year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.passenger_count_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Passenger Count Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "passenger count year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "count year": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "passenger count yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "count yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "passenger amount year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "amount year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.MoM_passengers": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "%MoM Passengers"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%MoM passengers": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage mom passenger": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct mom passenger": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "%mom traveler": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "%mom customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "%mom commuter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "%mom fare": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "Par rapport à l'an passé": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Par rapport à de l'an passé": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Sur la même période antérieure": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.passengers_last_5_years": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Passengers last 5 years"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "passengers last 5 years": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "5 years": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "last 5 years": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "passenger end 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger final 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger closing 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger concluding 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger finishing 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger former 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger latest 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger latter 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger past 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "passenger remaining 5 year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "date.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "date.annee": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Annee"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "annee": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "date.mois": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Mois"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "date.mois_nom": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Mois_nom "
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois nom": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Mois_nom": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "date.mois_abrege": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Mois abrege"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois abrege": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "date.jour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Jour"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jour": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic.color_passenger_operator": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Air_Traffic_Passenger_Statistics",
+			          "ConceptualProperty": "Color passenger Operator"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color passenger operator": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "operator": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "passenger operator": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "color passenger worker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "color passenger machinist": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "passenger worker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "passenger machinist": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "color passenger operative": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "color passenger hand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "worker": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "machinist": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "passenger operative": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "passenger hand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "date_has_jour": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.jour": {
+			          "Target": {
+			            "Entity": "date.jour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.jour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_jour"
+			        }
+			      ]
+			    },
+			    "date_has_mois_abrege": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.mois_abrege": {
+			          "Target": {
+			            "Entity": "date.mois_abrege"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.mois_abrege"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_mois_abreges"
+			        }
+			      ]
+			    },
+			    "date_has_mois_nom": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.mois_nom": {
+			          "Target": {
+			            "Entity": "date.mois_nom"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.mois_nom"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_mois_nom"
+			        }
+			      ]
+			    },
+			    "date_has_mois": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.mois": {
+			          "Target": {
+			            "Entity": "date.mois"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_moises"
+			        }
+			      ]
+			    },
+			    "date_has_annee": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.annee": {
+			          "Target": {
+			            "Entity": "date.annee"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.annee"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_annees"
+			        }
+			      ]
+			    },
+			    "date_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        },
+			        "date.date": {
+			          "Target": {
+			            "Entity": "date.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "date.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_dates"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_passengers_last_5_years": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.passengers_last_5_years": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.passengers_last_5_years"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.passengers_last_5_years"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_passengers_last_5_years"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_MoM_passengers": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.MoM_passengers": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.MoM_passengers"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.MoM_passengers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_MoM_passengers"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_passenger_count_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.passenger_count_year": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.passenger_count_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.passenger_count_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_passenger_count_year"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_passenger_count_previous_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.passenger_count_previous_year": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.passenger_count_previous_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.passenger_count_previous_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_passenger_count_previous_year"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_data_loaded_at": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.data_loaded_at": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.data_loaded_at"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.data_loaded_at"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_data_loaded_at"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_data_as_of": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.data_as_of": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.data_as_of"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.data_as_of"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_data_as_of"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_passenger_count": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.passenger_count": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.passenger_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.passenger_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_passenger_counts"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_boarding_area": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.boarding_area": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.boarding_area"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.boarding_area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_boarding_areas"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_terminal": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.terminal": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.terminal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.terminal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_terminals"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_price_category_code": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.price_category_code": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.price_category_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.price_category_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_price_category_codes"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_activity_type_code": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.activity_type_code": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.activity_type_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.activity_type_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_activity_type_codes"
+			        },
+			        {
+			          "DynamicAdjective": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Adjective": {
+			              "Role": "air_traffic_passenger_statistic.activity_type_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "activity_type_codes_describe_air_traffic_passenger_statistics"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_GEO_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.GEO_region": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.GEO_region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.GEO_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_GEO_regions"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_GEO_summary": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.GEO_summary": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.GEO_summary"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.GEO_summary"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_GEO_summaries"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_operating_airline_IATA_code": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.operating_airline_IATA_code": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.operating_airline_IATA_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.operating_airline_IATA_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_operating_airline_IATA_codes"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_operating_airline": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.operating_airline": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.operating_airline"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.operating_airline"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_operating_airlines"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_activity_period_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.activity_period_start_date": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.activity_period_start_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.activity_period_start_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_activity_period_start_dates"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_in_boarding_area": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.boarding_area": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.boarding_area"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "air_traffic_passenger_statistic.boarding_area"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.boarding_area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_are_in_boarding_areas"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_in_GEO_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.GEO_region": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.GEO_region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "air_traffic_passenger_statistic.GEO_region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.GEO_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_are_in_GEO_regions"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_is_loaded_on_data_loaded_at": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.data_loaded_at": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.data_loaded_at"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "air_traffic_passenger_statistic.data_loaded_at"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "load": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "air_traffic_passenger_statistics_are_loaded_on_data_loaded_at"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_is_started_on_activity_period_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "air_traffic_passenger_statistic.activity_period_start_date": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.activity_period_start_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "air_traffic_passenger_statistic.activity_period_start_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "start": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "air_traffic_passenger_statistics_are_started_on_activity_period_start_dates"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_color_passenger_operator_operate_air_traffic_passenger_statistic": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic.color_passenger_operator": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic.color_passenger_operator"
+			          }
+			        },
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic.color_passenger_operator"
+			            },
+			            "Verbs": [
+			              {
+			                "operate": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "color_passenger_operator_operate_air_traffic_passenger_statistics"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic.color_passenger_operator"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "color_passenger_operator_have_air_traffic_passenger_statistics"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic.color_passenger_operator"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_color_passenger_operator"
+			        }
+			      ]
+			    },
+			    "air_traffic_passenger_statistic_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Air_Traffic_Passenger_Statistics"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "air_traffic_passenger_statistic": {
+			          "Target": {
+			            "Entity": "air_traffic_passenger_statistic"
+			          }
+			        },
+			        "date": {
+			          "Target": {
+			            "Entity": "date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "air_traffic_passenger_statistic"
+			            },
+			            "Object": {
+			              "Role": "date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "air_traffic_passenger_statistics_have_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "date"
+			            },
+			            "Object": {
+			              "Role": "air_traffic_passenger_statistic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_air_traffic_passenger_statistics"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
 			}
 		contentType: json
 
